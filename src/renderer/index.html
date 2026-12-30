@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="tabs"></nav>
+<header>
+  <button id="back" title="Назад (Alt+←)">←</button>
+  <button id="forward" title="Вперёд (Alt+→)">→</button>
+  <button id="reload" title="Обновить (Ctrl+R)">↻</button>
+  <input id="address" placeholder="Адрес или поисковый запрос" spellcheck="false" autocomplete="off">
+  <button id="bookmark" title="Закладка (Ctrl+D)">☆</button>
+</header>
+<ul id="suggestions"></ul>
+<main>
+  <section id="error" hidden>
+    <h1>Страница не загрузилась</h1>
+    <p id="reason"></p>
+    <button id="retry">Повторить</button>
+  </section>
+  <section id="home" hidden>
+    <h2>Закладки</h2><div id="bookmarks"></div>
+    <h2>Недавнее</h2><div id="recent"></div>
+    <button id="clear">Очистить историю</button>
+  </section>
+</main>
+<script src="renderer.js"></script>
+</body>
+</html>

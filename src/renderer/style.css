@@ -1,0 +1,26 @@
+:root { color-scheme: dark; --bg: #1b1d23; --raised: #292c35; --text: #e6e8ee; --dim: #8d93a3; --accent: #8fb4ff; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--text); font: 13px "Segoe UI", system-ui, sans-serif; overflow: hidden; height: 100vh; }
+button { background: none; border: 0; color: inherit; font: inherit; min-width: 30px; height: 30px; border-radius: 6px; cursor: pointer; }
+button:hover:enabled { background: var(--raised); }
+button:disabled { opacity: .3; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+nav { display: flex; gap: 2px; height: 40px; padding: 6px 8px 0; }
+.tab { display: flex; flex: 0 1 200px; min-width: 0; border-radius: 8px 8px 0 0; }
+.tab.on { background: var(--raised); }
+.tab button:first-child { flex: 1; min-width: 0; text-align: left; padding: 0 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+header { display: flex; gap: 4px; align-items: center; height: 44px; padding: 0 8px; background: var(--raised); }
+#address { flex: 1; min-width: 0; height: 30px; padding: 0 12px; background: var(--bg); color: inherit; border: 0; border-radius: 8px; font: inherit; }
+#suggestions { list-style: none; padding: 0; }
+#suggestions li { height: 32px; line-height: 32px; padding: 0 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+#suggestions li.on, #suggestions li:hover { background: var(--raised); }
+small { color: var(--dim); margin-left: 8px; }
+main { height: calc(100vh - 84px); overflow: auto; }
+section { max-width: 640px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 22px; font-weight: 600; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+p { color: var(--dim); margin: 8px 0 16px; overflow-wrap: anywhere; }
+#home div { margin-bottom: 24px; }
+#home div button { display: block; width: 100%; text-align: left; padding: 0 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#retry, #clear { background: var(--raised); padding: 0 14px; }
