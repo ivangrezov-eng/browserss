@@ -1,0 +1,19 @@
+{
+  "name": "mini-browser",
+  "version": "0.1.0",
+  "description": "Minimal dark desktop browser",
+  "author": "me",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": { "electron": "^45.8.2", "electron-builder": "^26.0.0" },
+  "build": {
+    "appId": "local.minibrowser",
+    "productName": "MiniBrowser",
+    "files": ["src/**", "package.json"],
+    "win": { "artifactName": "MiniBrowser.exe" }
+  }
+}
